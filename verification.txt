@@ -1,0 +1,15 @@
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Mathlib v4.36.0 (fc4f59e577feb1a4956671bc04ac18aaaf8cd842)
+SHA-256
+36cc385d3acbcbf58ed83b0eb8c54e3a0e6a44b91b7788b9a48f4cc3e6403347  TensorGame.lean
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+ece1ad46f1615bb1aa0d412b46eb63ebf931936ca316e9d47f5dfaab7167345b  lakefile.toml
+0c77795ba1e830c4194fba6a2e3310687b2fc3f730ac7a32e9483205473cde18  lake-manifest.json
+
+lean -j4 -o ../checked/TensorGame.olean TensorGame.lean
+'TG.Stream.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status 0
+
+leanchecker --verbose TensorGame
+replaying TensorGame
+Exit status 0
